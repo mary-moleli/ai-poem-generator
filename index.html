@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>AI Poem Generator</title>
     <link rel="stylesheet" href="style.css" />
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
   </head>
   <body>
     <div class="container">
@@ -13,7 +14,7 @@
       </header>
 
       <main>
-        <form>
+        <form id="input-generator">
           <input
             type="text"
             placeholder="Enter a poem theme..."
@@ -21,20 +22,17 @@
             required
             autocomplete="on"
             class="instructions"
+            id="user-input"
           />
           <input type="submit" class="submit-button" />
         </form>
-        <div class="poem">
-          poem first sentence
-          <br />
-          poem second sentence
-          <br />
-        </div>
+        <div class="poem" id="poem"></div>
       </main>
       <footer>
         This open-sourced AI project is coded by Mary Moleli and is hosted on
         Netlify.
       </footer>
     </div>
+    <script src="index.js"></script>
   </body>
 </html>
